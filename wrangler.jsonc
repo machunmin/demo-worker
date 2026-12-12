@@ -1,0 +1,21 @@
+{
+  "$schema": "https://unpkg.com/wrangler@latest/config-schema.json",
+  "name": "demo-worker",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "keep_vars": true,
+
+  "vars": {
+    "AI_PRIMARY": "deepseek",
+    // 防白嫖：每位陌生访客每天最多免费试聊次数
+    "DEMO_DAILY_LIMIT": "30",
+    // 右上角“想要同款”按钮引导联系方式（填你的微信、邮箱或购买链接）
+    "BUY_CONTACT": "微信号：请替换为你的微信 ｜ 邮箱：support@mail.vod88.top",
+    "BUY_PRICE_TIP": "支持独立私有化部署（0元服务器费）或直接开通分身账号"
+  },
+
+  // 绑定免费的 Cloudflare Workers AI 作为兜底
+  "ai": {
+    "binding": "AI"
+  }
+}
